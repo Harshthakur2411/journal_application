@@ -1,0 +1,6 @@
+com\HarshThakur\journalApplication\controller\Healthcheck.class
+com\HarshThakur\journalApplication\entity\JournalEntry.class
+com\HarshThakur\journalApplication\controller\JournalEntryControllerV2.class
+com\HarshThakur\journalApplication\Repository\JournalEntryRepository.class
+com\HarshThakur\journalApplication\service\JournalEntryService.class
+com\HarshThakur\journalApplication\JournalApplication.class
